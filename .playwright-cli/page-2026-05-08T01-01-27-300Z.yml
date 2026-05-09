@@ -1,0 +1,208 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - button "JumpServer PAM" [ref=e5] [cursor=pointer]:
+        - img [ref=e7]
+        - generic [ref=e10]: JumpServer PAM
+      - generic "当前组织" [ref=e11]:
+        - img [ref=e12]
+        - combobox [ref=e13]:
+          - option "全局组织" [selected]
+          - option "R&D Team"
+          - option "Finance Ops"
+          - option "Audit Center"
+        - img [ref=e14]
+      - navigation [ref=e16]:
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: 控制台
+          - button "仪表盘" [ref=e19] [cursor=pointer]:
+            - img [ref=e20]
+            - generic [ref=e25]: 仪表盘
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: 身份安全
+          - button "身份认证 / MFA" [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+            - generic [ref=e38]: 身份认证 / MFA
+          - button "组织管理" [ref=e39] [cursor=pointer]:
+            - img [ref=e40]
+            - generic [ref=e44]: 组织管理
+          - button "角色管理 RBAC" [ref=e45] [cursor=pointer]:
+            - img [ref=e46]
+            - generic [ref=e49]: 角色管理 RBAC
+        - generic [ref=e50]:
+          - paragraph [ref=e51]: 资产管理
+          - button "资产与同步" [ref=e52] [cursor=pointer]:
+            - img [ref=e53]
+            - generic [ref=e63]: 资产与同步
+          - button "账号自动化" [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e68]: 账号自动化
+        - generic [ref=e69]:
+          - paragraph [ref=e70]: 权限策略
+          - button "访问控制" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e75]: 访问控制
+          - button "工单管理" [ref=e76] [cursor=pointer]:
+            - img [ref=e77]
+            - generic [ref=e81]: 工单管理
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: 工作台
+          - button "资产登录 / 命令复核" [ref=e84] [cursor=pointer]:
+            - img [ref=e85]
+            - generic [ref=e88]: 资产登录 / 命令复核
+        - generic [ref=e89]:
+          - paragraph [ref=e90]: 审计
+          - button "审计中心" [ref=e91] [cursor=pointer]:
+            - img [ref=e92]
+            - generic [ref=e95]: 审计中心
+        - generic [ref=e96]:
+          - paragraph [ref=e97]: 系统
+          - button "企业集成" [ref=e98] [cursor=pointer]:
+            - img [ref=e99]
+            - generic [ref=e102]: 企业集成
+          - button "LOGO 与主题" [ref=e103] [cursor=pointer]:
+            - img [ref=e104]
+            - generic [ref=e110]: LOGO 与主题
+    - main [ref=e111]:
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - paragraph [ref=e114]: 控制台 / 仪表盘
+          - heading "仪表盘" [level=1] [ref=e115]
+        - generic [ref=e116]:
+          - button "全局搜索" [ref=e117] [cursor=pointer]:
+            - img [ref=e118]
+          - button "刷新" [ref=e121] [cursor=pointer]:
+            - img [ref=e122]
+          - button "查看通知" [ref=e127] [cursor=pointer]:
+            - generic [ref=e128]: 3 通知
+          - button "用户设置" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: Administrator
+            - generic [ref=e131]: A
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - paragraph [ref=e135]: 公告：PAM 重新开发计划
+            - heading "企业级堡垒机控制面" [level=2] [ref=e136]
+            - generic [ref=e137]: 当前组织为 全局组织。本版本覆盖身份源、MFA、资产同步、账号自动化、工单审批、审计与 Web 资产访问的主流程。
+          - button "打开工作台" [ref=e138] [cursor=pointer]:
+            - text: 打开工作台
+            - img [ref=e139]
+        - generic [ref=e141]:
+          - article [ref=e142]:
+            - img [ref=e144]
+            - generic [ref=e146]:
+              - paragraph [ref=e147]: 在线会话数
+              - strong [ref=e148]: "192"
+              - generic [ref=e149]: 实时监控
+          - article [ref=e150]:
+            - img [ref=e152]
+            - generic [ref=e156]:
+              - paragraph [ref=e157]: 用户总数
+              - strong [ref=e158]: "328"
+              - generic [ref=e159]: 本周新增 4
+          - article [ref=e160]:
+            - img [ref=e162]
+            - generic [ref=e166]:
+              - paragraph [ref=e167]: 资产总数
+              - strong [ref=e168]: 161,881
+              - generic [ref=e169]: 本周新增 12
+          - article [ref=e170]:
+            - img [ref=e172]
+            - generic [ref=e174]:
+              - paragraph [ref=e175]: 待审批工单
+              - strong [ref=e176]: "2"
+              - generic [ref=e177]: 命令/登录复核
+          - article [ref=e178]:
+            - img [ref=e180]
+            - generic [ref=e183]:
+              - paragraph [ref=e184]: 运行中任务
+              - strong [ref=e185]: "1"
+              - generic [ref=e186]: 改密/收集/备份
+        - generic [ref=e187]:
+          - generic [ref=e189]:
+            - heading "用户 / 资产活跃趋势" [level=2] [ref=e190]
+            - paragraph [ref=e191]: 参考 JumpServer 控制台的数据视图，展示会话、命令与资产活跃情况。
+          - application [ref=e194]:
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - generic [ref=e215]: 05-01
+                - generic [ref=e217]: 05-02
+                - generic [ref=e219]: 05-03
+                - generic [ref=e221]: 05-04
+                - generic [ref=e223]: 05-05
+                - generic [ref=e225]: 05-06
+                - generic [ref=e227]: 05-07
+              - generic [ref=e228]:
+                - generic [ref=e230]: "0"
+                - generic [ref=e232]: "25"
+                - generic [ref=e234]: "50"
+                - generic [ref=e236]: "75"
+                - generic [ref=e238]: "100"
+        - generic [ref=e239]:
+          - generic [ref=e241]:
+            - heading "账号风险" [level=2] [ref=e242]
+            - paragraph [ref=e243]: 弱口令、重复密码、长期未登录和新账号发现。
+          - application [ref=e246]:
+            - generic [ref=e270]:
+              - generic [ref=e271]:
+                - generic [ref=e273]: "0"
+                - generic [ref=e275]: "95"
+                - generic [ref=e277]: "190"
+                - generic [ref=e279]: "285"
+                - generic [ref=e281]: "380"
+              - generic [ref=e282]:
+                - generic [ref=e284]: 新账号发现
+                - generic [ref=e286]: 长期未登录
+                - generic [ref=e288]: 密码过期
+                - generic [ref=e290]: 重复密码
+                - generic [ref=e292]: 弱密码
+        - generic [ref=e293]:
+          - generic [ref=e295]:
+            - heading "核心能力地图" [level=2] [ref=e296]
+            - paragraph [ref=e297]: 认证、账号、授权、审计四个基础能力贯穿全部资产类型。
+          - generic [ref=e298]:
+            - generic [ref=e299]:
+              - img [ref=e300]
+              - text: SSH
+            - generic [ref=e302]:
+              - img [ref=e303]
+              - text: Windows
+            - generic [ref=e305]:
+              - img [ref=e306]
+              - text: Kubernetes
+            - generic [ref=e308]:
+              - img [ref=e309]
+              - text: Database
+            - generic [ref=e311]:
+              - img [ref=e312]
+              - text: RemoteApp
+            - generic [ref=e314]:
+              - generic [ref=e315]: Authentication
+              - generic [ref=e316]: Account
+              - generic [ref=e317]: Authorization
+              - generic [ref=e318]: Audit
+            - generic [ref=e319]:
+              - generic [ref=e320]: Admin
+              - generic [ref=e321]: DBA
+              - generic [ref=e322]: Developer
+              - generic [ref=e323]: QA
+              - generic [ref=e324]: Other
+        - generic [ref=e325]:
+          - generic [ref=e327]:
+            - heading "资产类型占比" [level=2] [ref=e328]
+            - paragraph [ref=e329]: 主机、数据库、Kubernetes、RemoteApp 与 Web 资产分布。
+          - generic "资产类型占比" [ref=e330]:
+            - 'generic "Linux: 34%" [ref=e331]'
+            - 'generic "Windows: 18%" [ref=e332]'
+            - 'generic "Database: 22%" [ref=e333]'
+            - 'generic "Kubernetes: 7%" [ref=e334]'
+            - 'generic "RemoteApp: 11%" [ref=e335]'
+            - 'generic "Web: 8%" [ref=e336]'
+          - generic [ref=e337]:
+            - generic [ref=e338]: Linux
+            - generic [ref=e340]: Windows
+            - generic [ref=e342]: Database
+            - generic [ref=e344]: Kubernetes
+            - generic [ref=e346]: RemoteApp
+            - generic [ref=e348]: Web
+  - generic [ref=e350]: 新账号发现

@@ -1,0 +1,335 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - button "JumpServer PAM" [ref=e5] [cursor=pointer]:
+        - img [ref=e7]
+        - generic [ref=e10]: JumpServer PAM
+      - generic "当前组织" [ref=e11]:
+        - img [ref=e12]
+        - combobox [ref=e13]:
+          - option "全局组织" [selected]
+          - option "R&D Team"
+          - option "Finance Ops"
+          - option "Audit Center"
+        - img [ref=e14]
+      - navigation [ref=e16]:
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: 控制台
+          - button "仪表盘" [ref=e19] [cursor=pointer]:
+            - img [ref=e20]
+            - generic [ref=e25]: 仪表盘
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: 身份安全
+          - button "身份认证 / MFA" [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+            - generic [ref=e38]: 身份认证 / MFA
+          - button "组织管理" [ref=e39] [cursor=pointer]:
+            - img [ref=e40]
+            - generic [ref=e44]: 组织管理
+          - button "角色管理 RBAC" [ref=e45] [cursor=pointer]:
+            - img [ref=e46]
+            - generic [ref=e49]: 角色管理 RBAC
+        - generic [ref=e50]:
+          - paragraph [ref=e51]: 资产管理
+          - button "资产与同步" [ref=e52] [cursor=pointer]:
+            - img [ref=e53]
+            - generic [ref=e63]: 资产与同步
+          - button "账号自动化" [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e68]: 账号自动化
+        - generic [ref=e69]:
+          - paragraph [ref=e70]: 权限策略
+          - button "访问控制" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e75]: 访问控制
+          - button "工单管理" [ref=e76] [cursor=pointer]:
+            - img [ref=e77]
+            - generic [ref=e81]: 工单管理
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: 工作台
+          - button "资产登录 / 命令复核" [ref=e84] [cursor=pointer]:
+            - img [ref=e85]
+            - generic [ref=e88]: 资产登录 / 命令复核
+        - generic [ref=e89]:
+          - paragraph [ref=e90]: 审计
+          - button "审计中心" [ref=e91] [cursor=pointer]:
+            - img [ref=e92]
+            - generic [ref=e95]: 审计中心
+        - generic [ref=e96]:
+          - paragraph [ref=e97]: 系统
+          - button "企业集成" [active] [ref=e98] [cursor=pointer]:
+            - img [ref=e99]
+            - generic [ref=e102]: 企业集成
+          - button "LOGO 与主题" [ref=e103] [cursor=pointer]:
+            - img [ref=e104]
+            - generic [ref=e110]: LOGO 与主题
+    - main [ref=e111]:
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - paragraph [ref=e114]: 控制台 / 企业集成
+          - heading "企业集成" [level=1] [ref=e373]
+        - generic [ref=e116]:
+          - button "全局搜索" [ref=e117] [cursor=pointer]:
+            - img [ref=e118]
+          - button "刷新" [ref=e121] [cursor=pointer]:
+            - img [ref=e122]
+          - button "查看通知" [ref=e127] [cursor=pointer]:
+            - generic [ref=e128]: 7 通知
+          - button "用户设置" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: Administrator
+            - generic [ref=e131]: A
+      - generic [ref=e374]:
+        - generic [ref=e375]:
+          - generic [ref=e376]:
+            - heading "单点登录与企业集成" [level=2] [ref=e377]
+            - paragraph [ref=e378]: SSO、企业 IM、短信平台、邮箱、Vault、REST API、RemoteApp 应用目录和客户端连接统一在系统集成层管理。
+          - generic [ref=e380]:
+            - generic [ref=e381]: 7 个阻断项
+            - button "探测当前适配器" [ref=e382] [cursor=pointer]:
+              - img [ref=e383]
+              - text: 探测当前适配器
+        - generic [ref=e388]:
+          - generic [ref=e390]:
+            - heading "企业接入态势" [level=2] [ref=e391]
+            - paragraph [ref=e392]: /api/readiness 作为流量接入门禁；阻断项必须闭环后才能进入生产流量。
+          - generic [ref=e393]:
+            - article [ref=e394]:
+              - img [ref=e396]
+              - generic [ref=e398]:
+                - paragraph [ref=e399]: 门禁状态
+                - strong [ref=e400]:
+                  - generic [ref=e401]: Blocked
+                - generic [ref=e402]: 检查时间 09:01:27
+            - article [ref=e403]:
+              - img [ref=e405]
+              - generic [ref=e407]:
+                - paragraph [ref=e408]: 阻断项
+                - strong [ref=e409]: "7"
+                - generic [ref=e410]: 适配器 / 存储 / 生产探测
+            - article [ref=e411]:
+              - img [ref=e413]
+              - generic [ref=e414]:
+                - paragraph [ref=e415]: 配置完整
+                - strong [ref=e416]: 1/6
+                - generic [ref=e417]: 环境变量完整的适配器
+            - article [ref=e418]:
+              - img [ref=e420]
+              - generic [ref=e422]:
+                - paragraph [ref=e423]: 未闭合风险
+                - strong [ref=e424]: "7"
+                - generic [ref=e425]: 缺配置 / 连接失败 / 存储风险
+            - article [ref=e426]:
+              - img [ref=e428]
+              - generic [ref=e431]:
+                - paragraph [ref=e432]: 健康适配器
+                - strong [ref=e433]: 1/6
+                - generic [ref=e434]: 生产连接正常 / 本地 API
+          - generic [ref=e435]:
+            - article [ref=e436]:
+              - generic [ref=e437]:
+                - generic [ref=e438]: 阻断
+                - strong [ref=e439]: 身份与 MFA
+              - paragraph [ref=e440]: SSO、企业身份源、短信认证、RADIUS 二次认证。
+              - generic [ref=e441]: 0/3 就绪 · 3 风险
+            - article [ref=e442]:
+              - generic [ref=e443]:
+                - generic [ref=e444]: 阻断
+                - strong [ref=e445]: 账号密文与通知
+              - paragraph [ref=e446]: Vault、邮件、账号备份密钥和任务通知链路。
+              - generic [ref=e447]: 0/2 就绪 · 2 风险
+            - article [ref=e448]:
+              - generic [ref=e449]:
+                - generic [ref=e450]: 阻断
+                - strong [ref=e451]: 协议与应用
+              - paragraph [ref=e452]: KoKo/Lion/Chen/Tinker 协议连接器和 RemoteApp 目录。
+              - generic [ref=e453]: 0/1 就绪 · 1 风险
+            - article [ref=e454]:
+              - generic [ref=e455]:
+                - generic [ref=e456]: 正常
+                - strong [ref=e457]: 平台 API
+              - paragraph [ref=e458]: REST API、自动化触发和外部系统调用入口。
+              - generic [ref=e459]: 1/1 就绪 · 0 风险
+          - generic [ref=e460]:
+            - generic [ref=e461]:
+              - img [ref=e462]
+              - text: HashiCorp Vault：缺少生产配置
+            - generic [ref=e464]:
+              - img [ref=e465]
+              - text: 短信认证网关：缺少生产配置
+            - generic [ref=e467]:
+              - img [ref=e468]
+              - text: 企业 SSO Broker：缺少生产配置
+            - generic [ref=e470]:
+              - img [ref=e471]
+              - text: RADIUS MFA：缺少生产配置
+            - generic [ref=e473]:
+              - img [ref=e474]
+              - text: 协议连接器池：缺少生产配置
+            - generic [ref=e476]:
+              - img [ref=e477]
+              - text: 审计持久化：缺少持久审计存储
+        - generic [ref=e479]:
+          - generic [ref=e481]:
+            - heading "集成能力目录" [level=2] [ref=e482]
+            - paragraph [ref=e483]: 按企业部署链路查看能力覆盖。
+          - generic [ref=e484]:
+            - article [ref=e485]:
+              - img [ref=e486]
+              - generic [ref=e489]:
+                - heading "REST API" [level=3] [ref=e490]
+                - paragraph [ref=e491]: 资产账号密文检索、审计查询、自动化任务触发。
+              - generic [ref=e492]: 已接入后端适配器
+            - article [ref=e493]:
+              - img [ref=e494]
+              - generic [ref=e499]:
+                - heading "邮件系统" [level=3] [ref=e500]
+                - paragraph [ref=e501]: 工单、账号备份、风险检测报告通知。
+              - generic [ref=e502]: 待接入适配器
+            - article [ref=e503]:
+              - img [ref=e504]
+              - generic [ref=e507]:
+                - heading "HashiCorp Vault" [level=3] [ref=e508]
+                - paragraph [ref=e509]: 外部账号密文存储，支持元数据同步。
+              - generic [ref=e510]: 已接入后端适配器
+            - article [ref=e511]:
+              - img [ref=e512]
+              - generic [ref=e516]:
+                - heading "应用商店 / RemoteApp" [level=3] [ref=e517]
+                - paragraph [ref=e518]: Chrome、MSTSC、Navicat、SSMS、vSphere 等应用目录。
+              - generic [ref=e519]: 待接入适配器
+            - article [ref=e520]:
+              - img [ref=e521]
+              - generic [ref=e524]:
+                - heading "人脸识别 MFA" [level=3] [ref=e525]
+                - paragraph [ref=e526]: 登录与资产连接前验证，支持在线监控联动。
+              - generic [ref=e527]: 待接入适配器
+        - generic [ref=e528]:
+          - generic [ref=e530]:
+            - heading "后端适配器" [level=2] [ref=e531]
+            - paragraph [ref=e532]: 真实基础设施通过后端适配器边界接入；健康检查结果会写入审计。
+          - generic [ref=e533]:
+            - generic "适配器筛选" [ref=e534]:
+              - button "全部" [ref=e535] [cursor=pointer]
+              - button "风险" [ref=e536] [cursor=pointer]
+              - button "就绪" [ref=e537] [cursor=pointer]
+            - generic [ref=e538]:
+              - img [ref=e539]
+              - textbox "筛选适配器" [ref=e542]:
+                - /placeholder: 搜索 SSO、Vault、协议连接器
+          - generic [ref=e543]:
+            - generic [ref=e544]:
+              - button "HashiCorp Vault vault · 未配置 缺少生产配置" [ref=e545] [cursor=pointer]:
+                - generic [ref=e546]:
+                  - strong [ref=e547]: HashiCorp Vault
+                  - generic [ref=e548]: vault · 未配置
+                - generic [ref=e549]: 缺少生产配置
+              - button "短信认证网关 sms · 未配置 缺少生产配置" [ref=e550] [cursor=pointer]:
+                - generic [ref=e551]:
+                  - strong [ref=e552]: 短信认证网关
+                  - generic [ref=e553]: sms · 未配置
+                - generic [ref=e554]: 缺少生产配置
+              - button "企业 SSO Broker identity · 未配置 缺少生产配置" [ref=e555] [cursor=pointer]:
+                - generic [ref=e556]:
+                  - strong [ref=e557]: 企业 SSO Broker
+                  - generic [ref=e558]: identity · 未配置
+                - generic [ref=e559]: 缺少生产配置
+              - button "RADIUS MFA identity · 未配置 缺少生产配置" [ref=e560] [cursor=pointer]:
+                - generic [ref=e561]:
+                  - strong [ref=e562]: RADIUS MFA
+                  - generic [ref=e563]: identity · 未配置
+                - generic [ref=e564]: 缺少生产配置
+              - button "协议连接器池 protocol · 未配置 缺少生产配置" [ref=e565] [cursor=pointer]:
+                - generic [ref=e566]:
+                  - strong [ref=e567]: 协议连接器池
+                  - generic [ref=e568]: protocol · 未配置
+                - generic [ref=e569]: 缺少生产配置
+              - button "REST API api · /api 本地 API" [ref=e570] [cursor=pointer]:
+                - generic [ref=e571]:
+                  - strong [ref=e572]: REST API
+                  - generic [ref=e573]: api · /api
+                - generic [ref=e574]: 本地 API
+            - article [ref=e575]:
+              - generic [ref=e576]:
+                - generic [ref=e577]:
+                  - strong [ref=e578]: 企业 SSO Broker
+                  - generic [ref=e579]: 未配置
+                - button "立即探测" [ref=e580] [cursor=pointer]:
+                  - img [ref=e581]
+                  - text: 立即探测
+              - generic [ref=e586]:
+                - generic [ref=e587]:
+                  - generic [ref=e588]: 状态
+                  - strong [ref=e589]:
+                    - generic [ref=e590]: 待配置
+                - generic [ref=e591]:
+                  - generic [ref=e592]: 生产风险
+                  - strong [ref=e593]:
+                    - generic [ref=e594]: 缺少生产配置
+                - generic [ref=e595]:
+                  - generic [ref=e596]: 最近检查
+                  - strong [ref=e597]: 未探测
+                - generic [ref=e598]:
+                  - generic [ref=e599]: 探测延迟
+                  - strong [ref=e600]: "-"
+              - generic [ref=e601]:
+                - generic [ref=e602]: OIDC
+                - generic [ref=e603]: OAuth2
+                - generic [ref=e604]: SAML2
+                - generic [ref=e605]: 企业 IM 扫码
+              - generic [ref=e606]:
+                - strong [ref=e607]: 配置缺口
+                - code [ref=e608]: PAM_SSO_ISSUER_URL
+                - code [ref=e609]: PAM_SSO_CLIENT_ID
+                - code [ref=e610]: PAM_SSO_CLIENT_SECRET
+          - group [ref=e611]:
+            - generic "查看原始适配器表格" [ref=e612] [cursor=pointer]
+        - generic [ref=e613]:
+          - generic [ref=e615]:
+            - heading "SSO Provider" [level=2] [ref=e616]
+            - paragraph [ref=e617]: 当前已启用的企业身份源。
+          - generic [ref=e618]:
+            - generic [ref=e619]:
+              - img [ref=e620]
+              - generic [ref=e624]:
+                - strong [ref=e625]: OpenID / OIDC
+                - generic [ref=e626]: 对接标准 OIDC 身份提供方。
+              - generic [ref=e627]: 已启用
+            - generic [ref=e628]:
+              - img [ref=e629]
+              - generic [ref=e633]:
+                - strong [ref=e634]: OAuth2
+                - generic [ref=e635]: 对接 GitHub、Google 等 OAuth2 服务商。
+              - generic [ref=e636]: 待配置
+            - generic [ref=e637]:
+              - img [ref=e638]
+              - generic [ref=e642]:
+                - strong [ref=e643]: SAML2
+                - generic [ref=e644]: 企业 IdP 元数据与断言映射。
+              - generic [ref=e645]: 待配置
+            - generic [ref=e646]:
+              - img [ref=e647]
+              - generic [ref=e651]:
+                - strong [ref=e652]: 企业微信 / 钉钉 / 飞书
+                - generic [ref=e653]: 扫码登录、企业身份绑定与通知回调。
+              - generic [ref=e654]: 待配置
+        - generic [ref=e655]:
+          - generic [ref=e657]:
+            - heading "部署与支持" [level=2] [ref=e658]
+            - paragraph [ref=e659]: 主备、HA 集群、Kubernetes 部署和 SLA 支持入口。
+          - generic [ref=e660]:
+            - generic [ref=e661]:
+              - img [ref=e662]
+              - text: Active-Standby
+            - generic [ref=e665]:
+              - img [ref=e666]
+              - text: HA Cluster
+            - generic [ref=e669]:
+              - img [ref=e670]
+              - text: K8S 部署
+            - generic [ref=e673]:
+              - img [ref=e674]
+              - text: 短信通知
+            - generic [ref=e677]:
+              - img [ref=e678]
+              - text: 专属 SLA
+  - generic [ref=e350]: 新账号发现
